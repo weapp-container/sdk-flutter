@@ -5,15 +5,15 @@
 <a id="public-distribution-candidate-preview7"></a>
 ## 公开发行候选：preview.7
 
-`0.1.0-preview.7.1` 的 Flutter 主包、platform interface 和五个原生平台包均已发布到 pub.dev。当前仍是预览版，没有稳定版。Android Maven 与 Linux/Windows Desktop 归档可匿名获取；iOS/macOS CocoaPods 规格引用的独立 SDK 归档仍不可用，不能据此宣称 Apple 平台公开构建可用。请按[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)核对平台边界。
+`0.1.0-preview.7.2` 的 Flutter 主包、platform interface 和五个原生平台包均已发布到 pub.dev。当前仍是预览版，没有稳定版。Android Maven 与 Linux/Windows Desktop 归档可匿名获取；iOS/macOS CocoaPods 规格引用的独立 SDK 归档仍不可用，不能据此宣称 Apple 平台公开构建可用。请按[SDK 发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)核对平台边界。
 
-版本 / Version: `0.1.0-preview.7.1`；C ABI `1`。
+版本 / Version: `0.1.0-preview.7.2`；C ABI `1`。
 
 七个公开包分别为 `weapp_container`、`weapp_container_platform_interface`、`weapp_container_android`、`weapp_container_ios`、`weapp_container_macos`、`weapp_container_linux` 和 `weapp_container_windows`。主包依赖按目标平台选择对应插件；注册源可下载不代表每个原生目标都已完成构建或设备验收。
 
 ```yaml
 dependencies:
-  weapp_container: 0.1.0-preview.7.1
+  weapp_container: 0.1.0-preview.7.2
 ```
 
 ```sh
@@ -35,7 +35,7 @@ Linux / Windows 的 CMake 下载固定 Desktop 归档并验证 SHA-256。离线�
 
 在 Flutter 应用中嵌入小程序容器。Android、iOS 使用原生 View，桌面端使用 Flutter 外部纹理；同一个 Dart Controller 负责加载本地 pack、导航、收发消息和管理会话。
 
-已复核源码示例版本：`0.1.0-preview.7.1`，原生 ABI：`1`。本仓库提供 Apache-2.0 许可的接入层，运行库从公开核心源码构建，或使用另行核验的配套归档。七个 Flutter 包均已发布到 pub.dev，原生构建和设备验收仍按目标平台分别记录。
+已复核源码示例版本：`0.1.0-preview.7.2`，原生 ABI：`1`。本仓库提供 Apache-2.0 许可的接入层，运行库从公开核心源码构建，或使用另行核验的配套归档。七个 Flutter 包均已发布到 pub.dev，原生构建和设备验收仍按目标平台分别记录。
 
 <a id="start-from-current-source"></a>
 ## 维护者源码构建

@@ -5,15 +5,15 @@
 <a id="公开发行候选preview7"></a>
 ## Public distribution candidate: preview.7
 
-The Flutter package, platform interface and all five native platform packages at `0.1.0-preview.7.1` are published on pub.dev. This is still a prerelease, with no stable version available. Android Maven and Linux/Windows Desktop archives are anonymously downloadable. The iOS/macOS CocoaPods specifications reference unavailable standalone SDK archives, so public Apple-platform builds are not yet usable. Check the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md) for platform boundaries.
+The Flutter package, platform interface and all five native platform packages at `0.1.0-preview.7.2` are published on pub.dev. This is still a prerelease, with no stable version available. Android Maven and Linux/Windows Desktop archives are anonymously downloadable. The iOS/macOS CocoaPods specifications reference unavailable standalone SDK archives, so public Apple-platform builds are not yet usable. Check the [SDK release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md) for platform boundaries.
 
-Version: `0.1.0-preview.7.1`；C ABI `1`。
+Version: `0.1.0-preview.7.2`；C ABI `1`。
 
 The seven public packages are `weapp_container`, `weapp_container_platform_interface`, `weapp_container_android`, `weapp_container_ios`, `weapp_container_macos`, `weapp_container_linux`, and `weapp_container_windows`. The main package selects the corresponding plugin for each platform. Registry availability does not imply that every native target has passed a build or device test.
 
 ```yaml
 dependencies:
-  weapp_container: 0.1.0-preview.7.1
+  weapp_container: 0.1.0-preview.7.2
 ```
 
 ```sh
@@ -35,7 +35,7 @@ Published archives include bridge sources and licenses. iOS/macOS remain blocked
 
 Embed a mini-program container in a Flutter application. Android and iOS use native Views; desktop platforms use Flutter external textures. One Dart Controller handles local packs, navigation, messages and session ownership.
 
-Reviewed source example version: `0.1.0-preview.7.1`; native ABI: `1`. This repository contains the Apache-2.0 integration layer. The runtime is a separately authorized binary dependency. All seven Flutter packages are published on pub.dev. Native builds and device acceptance remain recorded per target platform.
+Reviewed source example version: `0.1.0-preview.7.2`; native ABI: `1`. This repository contains the Apache-2.0 integration layer. The runtime is a separately authorized binary dependency. All seven Flutter packages are published on pub.dev. Native builds and device acceptance remain recorded per target platform.
 
 <a id="从当前源码开始"></a>
 ## Maintainer source builds

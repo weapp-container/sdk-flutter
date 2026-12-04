@@ -3,7 +3,7 @@
 
 [简体中文](README.md) · **English**
 
-This app uses the sibling `../weapp_container` package through a path dependency and loads the example pack from `assets/portable-pack`. The public Flutter SDK is `0.1.0-preview.7.1`, still a prerelease. See the [SDK README](../README.en.md) for pub.dev installation and target status, and the [public release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md) for Apple native archive limitations.
+This app uses the sibling `../weapp_container` package through a path dependency and loads the example pack from `assets/portable-pack`. The public Flutter SDK is `0.1.0-preview.7.2`, still a prerelease. See the [SDK README](../README.en.md) for pub.dev installation and target status, and the [public release status](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.en.md) for Apple native archive limitations.
 
 ## Run the Example
 

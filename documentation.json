@@ -42,8 +42,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "PUBLIC-RELEASE.md"
       },
-      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.1",
-      "reviewedChineseSha256": "c7b792c8a0ee4f8a771985cc0b15f4b20567e241f23219846286829d2da051c7",
+      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.2",
+      "reviewedChineseSha256": "ce48152290709bd3512ae1cbdf95d109dad93fcc28c9be7e9d378d3e04b90ecc",
       "legacyHeadingIds": []
     },
     {
@@ -56,7 +56,7 @@
         "path": "README.md"
       },
       "reviewedChineseSummary": "普通 Flutter 应用使用 pub.dev 依赖，平台限制、示例生成与维护流程已明确",
-      "reviewedChineseSha256": "d6a871a8164bcd5a6f66b475b4aea7a2971ea32362f1d1184d3d74140709c994",
+      "reviewedChineseSha256": "2b4b04cd29fcc44a3b774e87690c48427d9c01fb97159b54922c90ee6c993450",
       "legacyHeadingIds": []
     },
     {
@@ -69,7 +69,7 @@
         "path": "example/README.md"
       },
       "reviewedChineseSummary": "已复核 Flutter SDK 示例的 fixture 生成、平台工程生成、运行和报告验收说明。",
-      "reviewedChineseSha256": "6439451d105c1ff67a8ee39f499d40f9457a8eb25680366235b7355535d7f61d",
+      "reviewedChineseSha256": "a75da0bc674ef6d4bec9c1f1575d007fbce1f9cec7e4fd1dc6e344c670a6e9f8",
       "legacyHeadingIds": []
     },
     {
@@ -120,8 +120,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "e38446cf0c48fa2bdace4b571f6d917491312ecfd0a295eb0ae10608ec6f9095",
+      "reviewedChineseSummary": "同步 preview.7.2 原生运行库与公开发行入口，保持 Flutter 主包 API 不变。",
+      "reviewedChineseSha256": "afc7f8b1ca1538f3bdccc525a9af97077bc2bd527aa9af7697e8a81bebdd7717",
       "legacyHeadingIds": []
     },
     {
@@ -134,7 +134,7 @@
         "path": "weapp_container/README.md"
       },
       "reviewedChineseSummary": "Flutter 主包文档",
-      "reviewedChineseSha256": "26754def91296fe7e20ff10c7fdab8e5ff352329b6777c79f98b99d1f85d2001",
+      "reviewedChineseSha256": "7ead8a3208cbbb8a5be4c1766126566824b11419ac554111cd6d07c88255fe8a",
       "legacyHeadingIds": []
     },
     {
@@ -146,8 +146,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_android/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "3f501eeca973ad0ae077e17dbf8e3d77a6f13f8c392985e57659e32f85e0a7fe",
+      "reviewedChineseSummary": "同步 preview.7.2 原生运行库与公开发行入口，保持 Android 插件 API 不变。",
+      "reviewedChineseSha256": "001591db5f7542fdf9549fcaa08f6edb75671d6592e12d51b70fdc4c93b60412",
       "legacyHeadingIds": []
     },
     {
@@ -160,7 +160,7 @@
         "path": "weapp_container_android/README.md"
       },
       "reviewedChineseSummary": "Flutter Android 插件文档",
-      "reviewedChineseSha256": "fa5d864f5d475b715bf07c48c43e268e592e328417b4a83db2cdd6e60e834a13",
+      "reviewedChineseSha256": "2fb3216a81571efa3b985e9c43a8b88f2cdd097440d72d340a617eb536471cbb",
       "legacyHeadingIds": []
     },
     {
@@ -172,8 +172,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_ios/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "6157a9754bf8daada19ea0b7695e6dc105140a7f5e40ec29553d2f15c67b8e06",
+      "reviewedChineseSummary": "同步 preview.7.2 原生运行库与公开发行入口，保持 iOS 插件 API 不变。",
+      "reviewedChineseSha256": "2fa22c728d2b96d8a15aa0de887a29e2ffb2c547e6e1e67eb09df790f95b1ac5",
       "legacyHeadingIds": []
     },
     {
@@ -186,7 +186,7 @@
         "path": "weapp_container_ios/README.md"
       },
       "reviewedChineseSummary": "Flutter iOS 插件文档",
-      "reviewedChineseSha256": "9f4b78d05a49931d409905cf2f0c4187709d895b4334f33770359ceae792d7cf",
+      "reviewedChineseSha256": "f31ca339b58610fcd2970f942ed76f58d5c00946ac26b7f1c457b6674ae9c1f4",
       "legacyHeadingIds": []
     },
     {
@@ -198,8 +198,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_linux/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "67ac569b77bfe8987cab1fbb672303d9b2620be7c24df1157772b33b821be23f",
+      "reviewedChineseSummary": "同步 preview.7.2 Desktop 原生运行库与公开发行入口，保持 Linux 插件 API 不变。",
+      "reviewedChineseSha256": "bb22cf1ae78bf8b5728204940d13dec02c2b90231393496175ecc2fdb29626d3",
       "legacyHeadingIds": []
     },
     {
@@ -224,8 +224,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_macos/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "5a234a3bfb3f2000aab5d70727cc952c0b0507c1bba61a93dd50a9e6737b1845",
+      "reviewedChineseSummary": "同步 preview.7.2 Desktop 原生运行库与公开发行入口，保持 macOS 插件 API 不变。",
+      "reviewedChineseSha256": "e120efde0948cd2f4ac8b241803f879d7df55a7f4692c1697e86293ccf841c5c",
       "legacyHeadingIds": []
     },
     {
@@ -250,8 +250,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_platform_interface/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "27502c32c0010214ef228f0e05d3642cefb724fdfa1695c0b1ec3698047f056c",
+      "reviewedChineseSummary": "同步 preview.7.2 原生运行库与公开发行入口，保持 platform interface API 不变。",
+      "reviewedChineseSha256": "dde3cc409ea15045ca55991eff355fd475b221b0d05d3986c1ade1f000a3dba6",
       "legacyHeadingIds": []
     },
     {
@@ -276,8 +276,8 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_windows/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
-      "reviewedChineseSha256": "f23d3ab4694a7a9d98b3c679be7db9fe1f047ebda420d5cdda11136ac61472b3",
+      "reviewedChineseSummary": "同步 preview.7.2 Desktop 原生运行库与公开发行入口，保持 Windows 插件 API 不变。",
+      "reviewedChineseSha256": "fba99babab87bb867942f6b2d26b746788786850493e2305964cf01ead985680",
       "legacyHeadingIds": []
     },
     {
