@@ -1,3 +1,7 @@
+# 0.1.0-preview.7.2
+
+Align the macOS plugin with the preview.7.2 Desktop runtime and public release entry points without changing its API.
+
 # 0.1.0-preview.7.1
 
 Align the macOS plugin with the preview.7.1 Desktop runtime and public release entry points without changing its API.

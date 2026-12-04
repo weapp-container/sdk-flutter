@@ -42,6 +42,6 @@ test('every public Flutter package changelog names the candidate version', () =>
     'weapp_container_windows', 'weapp_container',
   ]) {
     const changelog = readFileSync(new URL(`../${name}/CHANGELOG.md`, import.meta.url), 'utf8');
-    assert.match(changelog, /^# 0\.1\.0-preview\.7\.1\s/m, name);
+    assert.match(changelog, /^# 0\.1\.0-preview\.7\.2\s/m, name);
   }
 });

@@ -1,3 +1,7 @@
+# 0.1.0-preview.7.2
+
+同步 preview.7.2 Desktop 原生运行库与公开发行入口，保持 Windows 插件 API 不变。
+
 # 0.1.0-preview.7.1
 
 同步 preview.7.1 Desktop 原生运行库与公开发行入口，保持 Windows 插件 API 不变。

@@ -1,3 +1,7 @@
+# 0.1.0-preview.7.2
+
+Align the public package with the preview.7.2 native runtime and release entry points without changing the platform interface API.
+
 # 0.1.0-preview.7.1
 
 Align the public package with the preview.7.1 native runtime and release entry points without changing the platform interface API.
