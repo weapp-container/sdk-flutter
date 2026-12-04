@@ -42,7 +42,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "PUBLIC-RELEASE.md"
       },
-      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.1",
+      "reviewedChineseSummary": "公开预览发行 0.1.0-preview.7.2",
       "reviewedChineseSha256": "c7b792c8a0ee4f8a771985cc0b15f4b20567e241f23219846286829d2da051c7",
       "legacyHeadingIds": []
     },
@@ -120,7 +120,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "e38446cf0c48fa2bdace4b571f6d917491312ecfd0a295eb0ae10608ec6f9095",
       "legacyHeadingIds": []
     },
@@ -146,7 +146,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_android/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "3f501eeca973ad0ae077e17dbf8e3d77a6f13f8c392985e57659e32f85e0a7fe",
       "legacyHeadingIds": []
     },
@@ -172,7 +172,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_ios/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "6157a9754bf8daada19ea0b7695e6dc105140a7f5e40ec29553d2f15c67b8e06",
       "legacyHeadingIds": []
     },
@@ -198,7 +198,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_linux/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "67ac569b77bfe8987cab1fbb672303d9b2620be7c24df1157772b33b821be23f",
       "legacyHeadingIds": []
     },
@@ -224,7 +224,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_macos/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "5a234a3bfb3f2000aab5d70727cc952c0b0507c1bba61a93dd50a9e6737b1845",
       "legacyHeadingIds": []
     },
@@ -250,7 +250,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_platform_interface/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "27502c32c0010214ef228f0e05d3642cefb724fdfa1695c0b1ec3698047f056c",
       "legacyHeadingIds": []
     },
@@ -276,7 +276,7 @@
         "repository": "weapp-container/sdk-flutter",
         "path": "weapp_container_windows/CHANGELOG.md"
       },
-      "reviewedChineseSummary": "0.1.0-preview.7.1",
+      "reviewedChineseSummary": "0.1.0-preview.7.2",
       "reviewedChineseSha256": "f23d3ab4694a7a9d98b3c679be7db9fe1f047ebda420d5cdda11136ac61472b3",
       "legacyHeadingIds": []
     },

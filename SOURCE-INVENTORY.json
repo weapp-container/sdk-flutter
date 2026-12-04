@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "sdkVersion": "0.1.0-preview.7.1",
-  "sourceFilesSha256": "b9a33c2a9b612179e16397f0a2b81bf4fcb079929965c73f36dae50342024114",
-  "review": "Wait for Flutter consumer input to settle before acceptance verification.",
+  "sdkVersion": "0.1.0-preview.7.2",
+  "sourceFilesSha256": "0c6ac087b04f8dde40230d2beeabf19b4115a6b5daffb0fa522f895537a9a249",
+  "review": "Align reviewed SDK source and public runtime lock with core preview.7.2.",
   "scope": "Current reviewed SDK wrapper source bytes only; this inventory is not build, artifact, device or parity acceptance evidence.",
   "historicalOrigin": {
     "path": "ORIGIN.json",
@@ -101,32 +101,32 @@
     },
     {
       "path": "PUBLIC-RELEASE.en.md",
-      "sha256": "ab691584ae730612f598f8e5f47eb022c4b6dc7a863b55f672d585253146d4d2",
+      "sha256": "750664c2f70e063a9f6ae8cb1112931bab5bda27c0a1bed47b660fcb553bd49e",
       "size": 4597,
       "mode": "100644"
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "sha256": "c7b792c8a0ee4f8a771985cc0b15f4b20567e241f23219846286829d2da051c7",
+      "sha256": "ce48152290709bd3512ae1cbdf95d109dad93fcc28c9be7e9d378d3e04b90ecc",
       "size": 4173,
       "mode": "100644"
     },
     {
       "path": "README.en.md",
-      "sha256": "35f97c03579ed9c1960b25ff41485c1809397a186e7e025ea22c620dd9a57b0d",
-      "size": 16842,
+      "sha256": "a34e1a520c4b0d431169581be76814f152c687de716d4f4ac5bc9cb5c934131e",
+      "size": 15967,
       "mode": "100644"
     },
     {
       "path": "README.md",
-      "sha256": "8f2a3dfb71d06bc0892d252d31adc80990d02d0e40124e629bed2f39b6e1be77",
-      "size": 15345,
+      "sha256": "2b4b04cd29fcc44a3b774e87690c48427d9c01fb97159b54922c90ee6c993450",
+      "size": 14471,
       "mode": "100644"
     },
     {
       "path": "documentation.json",
-      "sha256": "e2b530ee44d40cd623e07d639d87177cc16c48b880c92aa2223bd14ae7e87037",
-      "size": 11130,
+      "sha256": "1d775ad3c63a77b20f36ba615fcac03a16b7639b8a8c01ff4387ea9139e0e3d0",
+      "size": 11162,
       "mode": "100644"
     },
     {
@@ -137,14 +137,14 @@
     },
     {
       "path": "example/README.en.md",
-      "sha256": "f56d0677a3bc6f09b9487bb76f3904f100066a656c0ee4ea7388eb864c0afda7",
-      "size": 3091,
+      "sha256": "568e454f4b40288126801fa477349ae94a5517d85524b2caa27395775e58c1cc",
+      "size": 3122,
       "mode": "100644"
     },
     {
       "path": "example/README.md",
-      "sha256": "ebc2d52b980efd38c0a9a8fbab19a77eba7277c8bbd280b3a104b882d7230895",
-      "size": 2869,
+      "sha256": "a75da0bc674ef6d4bec9c1f1575d007fbce1f9cec7e4fd1dc6e344c670a6e9f8",
+      "size": 2878,
       "mode": "100644"
     },
     {
@@ -269,7 +269,7 @@
     },
     {
       "path": "native_desktop/prepare.mjs",
-      "sha256": "f037fac43c0d060b133a63fd24682d375b89199e9a749aaaf13e2f18553ef3a2",
+      "sha256": "ba097e7a9f0e8a4b87b31d40f32bb2c159913ce896401d708287f4647a32784d",
       "size": 7455,
       "mode": "100644"
     },
@@ -299,14 +299,14 @@
     },
     {
       "path": "native_desktop/tests/host-lifecycle.en.md",
-      "sha256": "940293af7dcc96507d873be7c0dcdb676bc14e4eb5e8648b8e1a5f815356178e",
-      "size": 6325,
+      "sha256": "bd90b7c1d5b7730e55d2b552d917a60c0c0872d2d96de6e9de7e277d27556ed9",
+      "size": 6340,
       "mode": "100644"
     },
     {
       "path": "native_desktop/tests/host-lifecycle.md",
-      "sha256": "34909829b187007c943febcb21349bf6c51ff225da02c663cbc95e44493bd374",
-      "size": 6317,
+      "sha256": "24276de92f3184f1f5c0e92b165b9e8caa01c2bd9521e6c0afceedac9c0d8bf6",
+      "size": 6323,
       "mode": "100644"
     },
     {
@@ -437,13 +437,13 @@
     },
     {
       "path": "tests/pub-publication.test.mjs",
-      "sha256": "17525cb686b022d0422dedec312c10912d59c56d1a30f9b1641bdefcb0456141",
+      "sha256": "bb4ecb86e61c468cabac396d2f73bedf23d9a63aab0324457731c6295db7863f",
       "size": 2743,
       "mode": "100644"
     },
     {
       "path": "tests/public-release.test.mjs",
-      "sha256": "1638828a0e0250fe76d61dc4723b45b12d70345af1e9d27efb37c61d9a2b3d6a",
+      "sha256": "1a249847315aa71407440532d63e43fe6327f6fe904378528657569164c8cbcb",
       "size": 3187,
       "mode": "100644"
     },
@@ -557,13 +557,13 @@
     },
     {
       "path": "tools/package.mjs",
-      "sha256": "769ae813288d52d155da80a6a36ee2f89386ef794171de23648987e29f84a62b",
+      "sha256": "22e543d40f6d46288c8741cd913ca5790ded88f0672f2a5fe93e0fd8e7f07f68",
       "size": 17979,
       "mode": "100644"
     },
     {
       "path": "tools/prepare-native.mjs",
-      "sha256": "f8ed046094766f2c6c79b9f0114a2a43fbd327a11f6d92ea015d54cdd8aa41f2",
+      "sha256": "4407b48dc2d51066b4bda22c57746cd160553f718ab4a8dd05cab4e75d7a8a56",
       "size": 4205,
       "mode": "100644"
     },
@@ -593,7 +593,7 @@
     },
     {
       "path": "tools/runtime-artifacts.mjs",
-      "sha256": "cb9443071d0b901a94f629882b55ebb590994ff0128da77526f935b7fe08f49f",
+      "sha256": "e69d13de6b78754f9ecbe5cdabbd732b5f24857c899ab5cebac0fb274c5816e0",
       "size": 21226,
       "mode": "100644"
     },
@@ -617,7 +617,7 @@
     },
     {
       "path": "tools/verify-native.mjs",
-      "sha256": "76d249c3259502b2d233abd1d2e33ec3d8d259d9c9482381d0e0dd839011211b",
+      "sha256": "47dce2ef7fcb0eec1aa43d10bb15bc97d3fbe631f5d81f1c606fa206930e26ef",
       "size": 4129,
       "mode": "100644"
     },
@@ -647,13 +647,13 @@
     },
     {
       "path": "weapp_container/README.en.md",
-      "sha256": "64a2272062cfc556194ca3239f163545c60d40dfbd4685c80226b2c572d83f01",
+      "sha256": "28230e1b760fc386dd923fe7fab15dc7ed0befbb5aa0134e2fe70ad6965f424a",
       "size": 10564,
       "mode": "100644"
     },
     {
       "path": "weapp_container/README.md",
-      "sha256": "26754def91296fe7e20ff10c7fdab8e5ff352329b6777c79f98b99d1f85d2001",
+      "sha256": "7ead8a3208cbbb8a5be4c1766126566824b11419ac554111cd6d07c88255fe8a",
       "size": 9917,
       "mode": "100644"
     },
@@ -689,7 +689,7 @@
     },
     {
       "path": "weapp_container/pubspec.yaml",
-      "sha256": "bf383567184912c61e1cfbfc80670bd4318081d01a457c83e911925cdd4070f9",
+      "sha256": "6bd34771218fff6ff2580b0553842aa690c80945f5734af7b09eb5f173b5199b",
       "size": 1054,
       "mode": "100644"
     },
@@ -779,19 +779,19 @@
     },
     {
       "path": "weapp_container_android/README.en.md",
-      "sha256": "eac8abbf8f210629dd0b64130080ef3ee07e403f7206cc51c815bdd0d658a89c",
+      "sha256": "e4e4f6cc324cfda02ede712de2a2eb642523c4bffa99a9645e30f15a4d3e329e",
       "size": 899,
       "mode": "100644"
     },
     {
       "path": "weapp_container_android/README.md",
-      "sha256": "fa5d864f5d475b715bf07c48c43e268e592e328417b4a83db2cdd6e60e834a13",
+      "sha256": "2fb3216a81571efa3b985e9c43a8b88f2cdd097440d72d340a617eb536471cbb",
       "size": 800,
       "mode": "100644"
     },
     {
       "path": "weapp_container_android/android/build.gradle",
-      "sha256": "70335574486676f6562f233fb93288d5b183cf8204bd958344863717d4b4ed82",
+      "sha256": "ddd8dfebfb8eb301448ac6f6c3756878069a90426e069098268df7adec80cb5a",
       "size": 1169,
       "mode": "100644"
     },
@@ -851,7 +851,7 @@
     },
     {
       "path": "weapp_container_android/pubspec.yaml",
-      "sha256": "fb23d93dda96b2ca15893e8242c25f2495baf32256138b54c4c15d1648fb2bb5",
+      "sha256": "3444893f54920ffb7e440b283fdaf2e1a591fe40d82aa80c45f7f4ee3d0a6d7b",
       "size": 575,
       "mode": "100644"
     },
@@ -881,13 +881,13 @@
     },
     {
       "path": "weapp_container_ios/README.en.md",
-      "sha256": "ab6a52f2dc1847fa30fc23d3b39660d06c9a34f4c71d093a33a319adccfa582e",
+      "sha256": "4efca9e5a24656eed34f7df2c13bd257d9d93f653526e6dc85dcba20d0b3bae1",
       "size": 1022,
       "mode": "100644"
     },
     {
       "path": "weapp_container_ios/README.md",
-      "sha256": "9f4b78d05a49931d409905cf2f0c4187709d895b4334f33770359ceae792d7cf",
+      "sha256": "f31ca339b58610fcd2970f942ed76f58d5c00946ac26b7f1c457b6674ae9c1f4",
       "size": 897,
       "mode": "100644"
     },
@@ -899,7 +899,7 @@
     },
     {
       "path": "weapp_container_ios/ios/weapp_container_ios.podspec",
-      "sha256": "89a33ac2164b4dcfa7e5c60f9cf892f0bb986ed9e9d63e8c2401349b648dd56d",
+      "sha256": "777d6ec4221cc46acc82daea87033cf24afcb0ba8a4d51e7c9f17b2f99f3ad61",
       "size": 773,
       "mode": "100644"
     },
@@ -911,7 +911,7 @@
     },
     {
       "path": "weapp_container_ios/pubspec.yaml",
-      "sha256": "0ee2e6d64f7a6028af293c556646276f856b4d2ca9709f10e6387f51f34de266",
+      "sha256": "c99e20a12276506e59f839bea42d8f0e97b2610f06bb01010bd33663994dc407",
       "size": 518,
       "mode": "100644"
     },
@@ -983,7 +983,7 @@
     },
     {
       "path": "weapp_container_linux/pubspec.yaml",
-      "sha256": "655a7df82f5a804d6d41869c934a0a4a42684b166a2e576ef834d0166c7de042",
+      "sha256": "69d65683c4d96bb97809bfe554f3e3bb95e62a1e6fb2ec2049cd81e9c91c1750",
       "size": 536,
       "mode": "100644"
     },
@@ -1037,13 +1037,13 @@
     },
     {
       "path": "weapp_container_macos/macos/weapp_container_macos.podspec",
-      "sha256": "684d6d1911928656789b97866ec476f3e70830d01438e9d77c5d1d46d4ea7893",
+      "sha256": "45879417376e099967a5282c62e31631963c65d8f24147659a7fd40ed243a7cf",
       "size": 1387,
       "mode": "100644"
     },
     {
       "path": "weapp_container_macos/pubspec.yaml",
-      "sha256": "a08d4430c9bb2d4eecda8549bfbc3660937a9a11e221e6b14a2613660874d789",
+      "sha256": "161787f89242bd60bfb664219edfa5e37f02d12b6252edd257b70c7e2d236c70",
       "size": 535,
       "mode": "100644"
     },
@@ -1091,7 +1091,7 @@
     },
     {
       "path": "weapp_container_platform_interface/pubspec.yaml",
-      "sha256": "22ff155c1cfd8514e40ea0173acd1468563e27c3096982a94f59526c4f42e0c7",
+      "sha256": "c69f78cf9d3024a864cd37cfb6c8ea156392c4edd7e3c11f78120b8279fc0418",
       "size": 411,
       "mode": "100644"
     },
@@ -1133,7 +1133,7 @@
     },
     {
       "path": "weapp_container_windows/pubspec.yaml",
-      "sha256": "ea44509d4997ec1cc52f824735f1d24b4b70cb1616dbd0dcdbe6a6579110f53e",
+      "sha256": "6319be78e093ae8e81c4877880a36d5b1da491e2a34fa0709787cb1b7665e123",
       "size": 544,
       "mode": "100644"
     },

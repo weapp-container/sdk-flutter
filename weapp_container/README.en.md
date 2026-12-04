@@ -3,11 +3,11 @@
 
 [简体中文](README.md) · **English**
 
-Version: `0.1.0-preview.7.1`; C ABI `1`.
+Version: `0.1.0-preview.7.2`; C ABI `1`.
 
 ```yaml
 dependencies:
-  weapp_container: 0.1.0-preview.7.1
+  weapp_container: 0.1.0-preview.7.2
 ```
 
 ```sh
@@ -18,7 +18,7 @@ Android API 26+; iOS 16+; macOS 12+ universal; Linux / Windows x86_64. Flutter 3
 
 Linux / Windows CMake downloads a fixed Desktop archive and verifies SHA-256. For offline builds, prefetch the exact archive and set `FETCHCONTENT_SOURCE_DIR_WEAPP_CONTAINER_RUNTIME` to its extracted directory. Each platform package includes its bridge sources, headers and licenses. Normal application installation requires no Node preparation command or sibling repository.
 
-`0.1.0-preview.7.1` is published on pub.dev. Native builds and device validation remain recorded per target platform. Historical private locks remain unchanged.
+`0.1.0-preview.7.2` is published on pub.dev. Native builds and device validation remain recorded per target platform. Historical private locks remain unchanged.
 
 Create a Controller and register host methods and event listeners before the first `load`. Run this in your page or route's session owner, outside `build()`:
 

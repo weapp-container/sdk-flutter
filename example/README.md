@@ -3,7 +3,7 @@
 
 **简体中文** · [English](README.en.md)
 
-此应用通过 path dependency 使用同仓库的 `../weapp_container`，并从 `assets/portable-pack` 加载示例 pack。公开 Flutter SDK 为 `0.1.0-preview.7.1`，仍是预览版。pub.dev 安装方式和平台状态见 [SDK README](../README.md)；Apple 平台的原生归档限制见[公开发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
+此应用通过 path dependency 使用同仓库的 `../weapp_container`，并从 `assets/portable-pack` 加载示例 pack。公开 Flutter SDK 为 `0.1.0-preview.7.2`，仍是预览版。pub.dev 安装方式和平台状态见 [SDK README](../README.md)；Apple 平台的原生归档限制见[公开发行状态](https://github.com/weapp-container/weapp-container/blob/main/docs/public-sdk-release.md)。
 
 ## 运行示例
 

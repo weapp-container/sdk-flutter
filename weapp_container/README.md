@@ -3,11 +3,11 @@
 
 **简体中文** · [English](README.en.md)
 
-版本： `0.1.0-preview.7.1`；C ABI `1`。
+版本： `0.1.0-preview.7.2`；C ABI `1`。
 
 ```yaml
 dependencies:
-  weapp_container: 0.1.0-preview.7.1
+  weapp_container: 0.1.0-preview.7.2
 ```
 
 ```sh
@@ -18,7 +18,7 @@ Android API 26+；iOS 16+；macOS 12+ universal；Linux / Windows x86_64。Flutt
 
 Linux / Windows 通过 CMake 下载固定版本的 Desktop 归档并校验 SHA-256。离线构建时，提前下载并校验该归档，将 `FETCHCONTENT_SOURCE_DIR_WEAPP_CONTAINER_RUNTIME` 指向解压目录。每个平台包包含桥接源码、头文件和许可，普通安装无需 Node 准备命令或兄弟仓库。
 
-`0.1.0-preview.7.1` 已发布到 pub.dev。原生构建和设备验证结果按目标平台分别记录，历史私有锁文件保留原样。
+`0.1.0-preview.7.2` 已发布到 pub.dev。原生构建和设备验证结果按目标平台分别记录，历史私有锁文件保留原样。
 
 先创建 Controller，并在首次 `load` 前注册宿主方法和事件。以下代码由页面或路由的会话管理逻辑执行，不放在 `build()` 中：
 
